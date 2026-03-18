@@ -2,6 +2,10 @@
 
 This project runs one ADK agent that calls `gws` directly (no MCP).
 
+## Medium Quick Setup
+
+https://medium.com/@krittametchuwongworaphinit/google-workspace-cli-x-google-adk-d9b0668753ef
+
 ## Tools Included
 
 - `list_upcoming_calendar_events(max_results=10)`
